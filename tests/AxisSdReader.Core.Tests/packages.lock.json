@@ -10,11 +10,11 @@
       },
       "LTRData.DiscUtils.Ext": {
         "type": "Direct",
-        "requested": "[1.0.91, )",
-        "resolved": "1.0.91",
-        "contentHash": "km47vUOkKerxucgrnPdaia1ktxWnZYv2zDF8yP/GBjlDdzMwdkMP3E2m0hGPomfkn2zI3JbmoChK2qBrhVK8JQ==",
+        "requested": "[1.0.92, )",
+        "resolved": "1.0.92",
+        "contentHash": "AFwhZ5gTh6eMdbn7P0Bf6yjtCkYntuWKEMaV4EuU/ATTqXx8WjUa80/DdviLVBV4NXxkdBtxrvoRfrrwVQUasw==",
         "dependencies": {
-          "LTRData.DiscUtils.Core": "1.0.91"
+          "LTRData.DiscUtils.Core": "1.0.92"
         }
       },
       "Microsoft.NET.Test.Sdk": {
@@ -56,16 +56,16 @@
       },
       "LTRData.DiscUtils.Core": {
         "type": "Transitive",
-        "resolved": "1.0.91",
-        "contentHash": "CLIlc+K9kP7BJjLIrdd29tWBh53uIqKsHjT/7Oigep1HcoODeJBTti7Cdes+QmIGPHcGCkWnqNeWMkHeGz7OSw==",
+        "resolved": "1.0.92",
+        "contentHash": "ysVu86eeU+ue8xVTDWXZcso7KmzVlPL3d0XCiLv9j+QT4k709rL9hoS2Cz/FouOfzMpethv14HRnK4gCMkMKAA==",
         "dependencies": {
-          "LTRData.DiscUtils.Streams": "1.0.91"
+          "LTRData.DiscUtils.Streams": "1.0.92"
         }
       },
       "LTRData.DiscUtils.Streams": {
         "type": "Transitive",
-        "resolved": "1.0.91",
-        "contentHash": "bjT45BWrzr9pYEjH9yp9N1PcjdYmY9QggVsjyviXXKCN9fcBxHqnAd+3AoEEUsbR8ZL8Gwa/HAPd05pwLEBN3Q==",
+        "resolved": "1.0.92",
+        "contentHash": "GGKrLKaK3Y7EngAiWz1PqV6CK902tjztpcODSz/+uoDqbhvgkIN7KMuMGxYOQhytIxoH1XVICY68fbvt3m4tLA==",
         "dependencies": {
           "LTRData.Extensions": "1.0.24"
         }
