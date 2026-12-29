@@ -10,11 +10,11 @@
       },
       "LTRData.DiscUtils.Ext": {
         "type": "Direct",
-        "requested": "[1.0.91, )",
-        "resolved": "1.0.91",
-        "contentHash": "km47vUOkKerxucgrnPdaia1ktxWnZYv2zDF8yP/GBjlDdzMwdkMP3E2m0hGPomfkn2zI3JbmoChK2qBrhVK8JQ==",
+        "requested": "[1.0.93, )",
+        "resolved": "1.0.93",
+        "contentHash": "P0rzIjOZd03WmG8t1FdyUgoG4nZd4kdwOeRJtPj206FeThWRxT8IkiyoLrJUfmLNBkW0Wa+9vtJTLnxaeHxJxA==",
         "dependencies": {
-          "LTRData.DiscUtils.Core": "1.0.91"
+          "LTRData.DiscUtils.Core": "1.0.93"
         }
       },
       "Microsoft.NET.Test.Sdk": {
@@ -56,24 +56,24 @@
       },
       "LTRData.DiscUtils.Core": {
         "type": "Transitive",
-        "resolved": "1.0.91",
-        "contentHash": "CLIlc+K9kP7BJjLIrdd29tWBh53uIqKsHjT/7Oigep1HcoODeJBTti7Cdes+QmIGPHcGCkWnqNeWMkHeGz7OSw==",
+        "resolved": "1.0.93",
+        "contentHash": "nAD3IAJI6Cgr5wXL5RC9/sVHqG6Aqgvwh7S0zlYZMB69fyvK89eBHMQ0tEf9LKY3aD+7efF8/2E8TVDXV48S6g==",
         "dependencies": {
-          "LTRData.DiscUtils.Streams": "1.0.91"
+          "LTRData.DiscUtils.Streams": "1.0.93"
         }
       },
       "LTRData.DiscUtils.Streams": {
         "type": "Transitive",
-        "resolved": "1.0.91",
-        "contentHash": "bjT45BWrzr9pYEjH9yp9N1PcjdYmY9QggVsjyviXXKCN9fcBxHqnAd+3AoEEUsbR8ZL8Gwa/HAPd05pwLEBN3Q==",
+        "resolved": "1.0.93",
+        "contentHash": "y0jYAE7Secv8oqKlj69bzFYK3KEDHpsV5mW+fNemT0EtH1XuXZXhPCtKANq5ZcsjTGhB9zj+KiLbj3gM36f/VQ==",
         "dependencies": {
-          "LTRData.Extensions": "1.0.24"
+          "LTRData.Extensions": "1.0.25"
         }
       },
       "LTRData.Extensions": {
         "type": "Transitive",
-        "resolved": "1.0.24",
-        "contentHash": "Tmkv948Mxrw7NO4gxNKvB9VDUMzcH1pv4TC07BWSFEsYTpc7H01bIstpclnDXQoKahrgGqrxo8VqE6BmK/9fug=="
+        "resolved": "1.0.25",
+        "contentHash": "f6ARRY3nS38ZMzP+7G4PQOJfrsnPu73WGds5MZTkrQ+55oWtttdQTDvQD1yCSS86XIM62QiD4ys1sfdbSrAVjw=="
       },
       "Microsoft.CodeCoverage": {
         "type": "Transitive",
